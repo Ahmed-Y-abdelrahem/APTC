@@ -14,19 +14,19 @@ const HeroIntro = () => {
     <>
       <motion.div 
         style={{ y: y1 }}
-        className="absolute inset-0"
+        className="absolute inset-0 "
       />
       
       {/* Main Content */}
-      <div className="relative z-10 container-custom px-4 md:px-6 lg:px-8">
+      <div className="relative z-10 container-custom px-4 md:px-6 lg:px-8 ">
         <motion.div
           initial="hidden"
           animate="visible"
           variants={stagger}
-          className="text-center max-w-6xl mx-auto"
+          className="text-center max-w-6xl mx-auto "
         >
           {/* Badge */}
-          <motion.div variants={fadeUp} className="mb-6">
+          <motion.div variants={fadeUp} className="mb-6 ">
             <div className={`inline-flex items-center gap-2 px-4 py-2 rounded-full backdrop-blur-sm border mb-8 ${
               isDarkMode 
                 ? 'bg-white/5 border-white/10' 
@@ -118,23 +118,7 @@ const HeroIntro = () => {
         </motion.div>
       </div>
 
-      {/* Scroll Indicator */}
-      <motion.div 
-        style={{ opacity }}
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10"
-      >
-        <motion.a
-          href="#about"
-          animate={{ y: [0, 10, 0] }}
-          transition={{ repeat: Infinity, duration: 2 }}
-          className={`inline-flex flex-col items-center gap-2 transition-colors ${
-            isDarkMode ? 'text-white/60 hover:text-white' : 'text-gray-600 hover:text-gray-900'
-          }`}
-        >
-          <span className="text-sm font-medium">Scroll</span>
-          <ChevronDown className="w-8 h-8" />
-        </motion.a>
-      </motion.div>
+
     </>
   );
 };

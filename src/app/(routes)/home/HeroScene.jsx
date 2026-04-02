@@ -20,25 +20,27 @@ const HeroScene = ({ children }) => {
     <section
       id="home"
       ref={containerRef}
-      className="relative min-h-screen w-full flex items-center justify-center overflow-hidden"
+      className="relative min-h-screen w-full flex items-center justify-center overflow-hidden "
     >
       {/* ================= BACKGROUND ================= */}
       <div className="absolute inset-0">
         {/* Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage:
-              `url(${assets.home_aptc})`,
-          }}
+        <div className="absolute inset-0">
+        <Image
+        src={assets.home_aptc}
+        alt="APTC Background"
+        fill
+        priority
+        className="object-cover object-center"
         />
+         </div>
 
         {/* Overlay */}
         <div
           className={`absolute inset-0 ${
             isDarkMode
-              ? 'bg-gradient-to-br from-aptc-dark/95 via-aptc-dark/90 to-aptc-dark/95'
-              : 'bg-gradient-to-br from-white/90 via-white/85 to-white/90'
+              ? 'bg-gradient-to-br from-aptc-dark/30 via-aptc-dark/50 to-aptc-dark/20'
+              : 'bg-gradient-to-br from-white/30 via-white/50 to-white/20'
           }`}
         />
 
@@ -69,17 +71,17 @@ const HeroScene = ({ children }) => {
       {/* ================= SCROLL INDICATOR ================= */}
       <motion.div
         style={{ opacity }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10"
+        className="absolute   bottom-4 left-1/2 -translate-x-1/2 z-10"
       >
         <motion.a
           href="#about"
           animate={{ y: [0, 10, 0] }}
           transition={{ repeat: Infinity, duration: 2 }}
-          className={`flex flex-col items-center gap-2 ${
+          className={`flex flex-col items-center  gap-2 ${
             isDarkMode ? 'text-white/60' : 'text-gray-600'
           }`}
         >
-          <span className="text-sm font-medium">Scroll</span>
+          <span className="text-sm font-medium ">Scroll</span>
           <ChevronDown className="w-8 h-8" />
         </motion.a>
       </motion.div>

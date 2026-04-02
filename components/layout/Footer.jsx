@@ -1,9 +1,7 @@
 'use client';
-
 import Image from 'next/image';
 import Link from 'next/link';
 import { Linkedin, Twitter, ArrowUp } from 'lucide-react';
-
 import { assets } from '../../lib/data/imgs/constants.js';
 import useScroll from '../../hooks/useScroll';
 
@@ -11,16 +9,14 @@ const QUICK_LINKS = [
   { name: 'Home', href: '/' },
   { name: 'About', href: '/about' },
   { name: 'Services', href: '/services' },
-  { name: 'Why APTC', href: '/projects' },
   { name: 'Contact', href: '/contact' },
 ];
 
 const SERVICES = [
-  'Electrical Testing',
-  'Commissioning',
-  'Relay Testing',
-  'Cable Testing',
-  'Power Quality',
+  'Electrical Testing&Commissioning',
+  'protection',
+  'Cable Termination',
+  'Substation Intalliation',
   'Maintenance',
 ];
 
@@ -61,8 +57,8 @@ export default function Footer() {
             <h4 className="font-semibold text-lg mb-5">Contact Us</h4>
             <ul className="space-y-3 text-sm text-gray-600 dark:text-gray-400">
               <li>Dammam, Saudi Arabia</li>
-              <li>+966 12 345 6789</li>
-              <li>info@aptc.com.sa</li>
+              <li>+966 56 026 9377</li>
+              <li>info@aptc.sa</li>
             </ul>
           </div>
         </div>

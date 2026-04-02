@@ -1,9 +1,21 @@
-import React from 'react'
+import AboutHero from './sections/AboutHero';
+import AboutIntro from './sections/AboutIntro';
+import MissionVision from './sections/MissionVision';
+import OurValues from './sections/OurValues';
+import WhyChooseAPTC from './sections/WhyChooseAPTC';
+import CTASection from './sections/CTASection';
 
-const page = () => {
+const AboutPage = () => {
   return (
-    <div>page</div>
-  )
-}
+    <>
+      <AboutHero />
+      <AboutIntro />
+      <MissionVision />
+      <OurValues />
+      <WhyChooseAPTC />
+      <CTASection />
+    </>
+  );
+};
 
-export default page
+export default AboutPage;

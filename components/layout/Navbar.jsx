@@ -16,7 +16,6 @@ const MENU = [
   { name: 'Home', path: '/' },
   { name: 'About', path: '/about' },
   { name: 'Services', path: '/services' },
-  { name: 'Why APTC', path: '/projects' },
   { name: 'Careers', path: '/careers' },
 ];
 

@@ -14,7 +14,7 @@ const AboutSection = () => {
   return (
     <section
       id="about"
-      className="relative py-20 md:py-32 px-4 bg-primary/10 dark:bg-primary/5 backdrop-blur-sm"
+      className="relative py-20 md:py-32 px-4 bg-primary/15 dark:bg-primary/10 backdrop-blur-sm"
     >
       <div className="relative z-10 max-w-6xl mx-auto">
         <motion.div
@@ -26,11 +26,11 @@ const AboutSection = () => {
         >
           {/* Badge */}
           <motion.div variants={fadeUp} className="inline-block mb-6">
-            <div className="px-6 py-3 rounded-full bg-gradient-to-r from-primary/20 to-accent/20 border border-primary/30">
-              <span className="text-sm font-semibold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-                About APTC
-              </span>
-            </div>
+              <div className="px-6 py-3 rounded-full backdrop-blur-md dark:bg-darkTheme/100 bg-gradient-to-r from-primary/20 to-accent/20 border border-primary/30">
+                <span className="text-sm font-semibold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                  ِAbout APTC
+                </span>
+              </div>
           </motion.div>
 
           {/* Title */}
@@ -64,7 +64,7 @@ const AboutSection = () => {
                 <motion.div
                   key={i}
                   variants={fadeUp}
-                  className="p-8 rounded-3xl bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 shadow-lg"
+                  className="p-8 rounded-3xl bg-white dark:bg-darkTheme/80 border border-gray-200 dark:border-white/10 shadow-lg"
                 >
                   <div className="flex items-center gap-4 mb-6">
                     <div className={`p-4 rounded-2xl ${item.iconBg} ${item.iconColor}`}>
@@ -93,7 +93,7 @@ const AboutSection = () => {
                 <motion.div
                   key={i}
                   variants={scaleIn}
-                  className="group p-6 rounded-2xl bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 hover:scale-105 transition"
+                  className="group p-6 rounded-2xl bg-white dark:bg-darkTheme/80 border border-gray-200 dark:border-white/10 hover:scale-105 transition"
                 >
                   <div className="mx-auto mb-4 w-fit p-4 rounded-full bg-gradient-to-br from-primary/10 to-accent/10 text-primary">
                     <Icon className="w-6 h-6" />
@@ -117,7 +117,7 @@ const AboutSection = () => {
                 <motion.div
                   key={i}
                   variants={fadeUp}
-                  className="p-10 rounded-3xl bg-gradient-to-br from-primary/5 via-white to-accent/5 dark:via-transparent border border-gray-200 dark:border-white/10 shadow-xl"
+                  className="p-10 rounded-3xl bg-white dark:bg-darkTheme/80 bg-gradient-to-br from-primary/5 via-white to-accent/5 dark:via-transparent border border-gray-200 dark:border-white/10 shadow-xl"
                 >
                   <div className="flex items-center gap-4 mb-6">
                     <div className="p-3 rounded-full bg-primary/10 text-primary">
