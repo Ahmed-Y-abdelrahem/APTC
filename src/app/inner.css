@@ -1,0 +1,105 @@
+.innerBanner .wrap{padding-block:clamp(46px,5vw,84px);animation:arrive .58s ease-out}
+.innerBanner .headline{font-size:clamp(42px,4.65vw,72px);max-width:780px;margin-bottom:16px}
+.innerBanner>img{animation:serviceZoom 1.25s ease-out;object-position:60% 45%}
+.innerBanner .introCopy{font-size:clamp(17px,1.35vw,20px);color:#edf6ff;line-height:1.5;max-width:565px}
+.innerBanner .actions{margin-top:25px;gap:24px}
+.innerBanner .action{background:#0071aa}
+.innerBanner .action:hover{background:white;color:#004470}
+.subLink{display:inline-flex;align-items:center;gap:8px;font-weight:500;border-bottom:1px solid #ffffff70}
+.subLink:hover{color:#99ddff;border-color:currentColor}
+.innerBanner svg,.channel svg,.years button,.aboutPage .goals>div,.credentials,.upload,.request :is(input,textarea,select){transition:transform .3s ease,color .25s,border-color .25s,background-color .25s,box-shadow .25s}
+.innerBanner a[href^="#"]:hover svg{transform:translateY(3px)}
+.formGrid{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0,1.18fr);align-items:start;gap:clamp(36px,6vw,94px)}
+.formGrid>*,.request fieldset,.request label,.names>*{min-width:0}
+.formGrid .headline,.credentials .headline{font-size:clamp(34px,3.3vw,50px)}
+.reach h2{margin-bottom:10px}
+.channel{display:flex;align-items:flex-start;gap:20px;padding:23px 0;border-bottom:1px solid var(--line)}
+.channel:last-child{border:0}
+.channel>span{display:grid;place-items:center;background:var(--panel);border-radius:14px;color:var(--blue);width:50px;height:50px;flex:none;transition:background-color .3s,color .3s}
+.channel h3{font-size:20px;font-weight:600;margin-bottom:4px}
+.channel a{color:var(--muted);display:flex;align-items:center;gap:10px;font-size:17px;min-height:36px;width:fit-content}
+.channel a svg{color:var(--blue)}
+.channel a:hover{color:var(--blue)}
+.channel a:hover svg,.subLink:hover svg{transform:translate(3px,-3px)}
+.channel:hover span,.channel:focus-within span{background:#006198;color:white}
+.request{padding:clamp(24px,3vw,44px);background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:0 15px 45px #00365a08}
+.request h2{font-size:clamp(25px,2.25vw,34px);line-height:1.2;font-weight:600;letter-spacing:-.03em;margin-bottom:22px}
+.request fieldset,.names,.request label{display:grid;gap:18px}
+.names{grid-template-columns:1fr 1fr}
+.request label{gap:7px;font-weight:500;line-height:1.5}
+.request :is(input:not([type=file]),select,textarea){font:inherit;font-weight:400;font-size:16px;background:var(--paper);color:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;width:100%}
+.request :is(input,textarea)::placeholder{color:var(--muted);opacity:.88}
+.request textarea{resize:vertical;min-height:108px}
+.request select{min-height:50px}
+.request :is(input,select,textarea):hover,.upload:hover{border-color:var(--blue)}
+.request :is(input,select,textarea):focus-visible,.upload:focus-within{border-color:var(--blue);outline:2px solid var(--blue);outline-offset:2px}
+.request .action{justify-self:start;justify-content:center;gap:16px}
+.request fieldset:disabled{opacity:.72}
+.request [role=status] p{margin-top:18px;line-height:1.55;color:var(--blue)}
+.request [role=status] a{text-decoration:underline}
+.upload{position:relative;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:5px;border:1px dashed var(--blue);color:var(--blue);border-radius:12px;padding:21px 14px;text-align:center;min-width:0;background:var(--paper)}
+.upload strong{max-width:100%;overflow-wrap:anywhere;font-weight:500}
+.upload small{font-size:14px;color:var(--muted)}
+.upload input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.upload:hover{box-shadow:0 5px 18px #03466912;transform:translateY(-2px)}
+.frame{position:relative;border-radius:18px;background:#0b3452;overflow:hidden}
+.frame img{object-fit:cover;animation:serviceZoom .75s ease-out;transition:transform .8s ease}
+.workLife .frame{aspect-ratio:1.95;margin-block:24px}
+.workLife .frame img{object-position:50% 46%}
+.workLife>p:not(.eyebrow),.moment p,.credentials p:not(.eyebrow){color:var(--muted);font-size:17px;line-height:1.65}
+.workLife .download{margin-top:18px}
+.aboutPage #overview{background:var(--paper);border-top:1px solid var(--line)}
+.aboutPage .storyArt>div+div{border-color:var(--paper)}
+.years{display:grid;grid-template-columns:repeat(6,1fr);margin-block:22px 28px}
+.years button{font-weight:500;color:var(--muted);font-size:20px;border-bottom:3px solid var(--line);padding:10px 0;position:relative}
+.years button:after{content:'';position:absolute;width:10px;height:10px;bottom:-6px;left:50%;border-radius:50%;transform:translateX(-50%);background:var(--line);transition:background .25s,box-shadow .25s}
+.years button:hover,.years button[aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
+.years button[aria-pressed=true]:after{background:#d72326;box-shadow:0 0 0 4px var(--panel)}
+.moment{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.moment .frame{border-radius:0;min-height:315px}
+.moment>div+div{padding:clamp(26px,3.6vw,54px);animation:arrive .45s ease-out;align-self:center}
+.moment b{font-size:clamp(42px,4vw,62px);color:var(--blue);font-weight:500;line-height:1}
+.moment h3{font-size:clamp(24px,2vw,31px);font-weight:600;line-height:1.2;margin:14px 0}
+.aboutPage .goals{margin-top:40px;gap:22px;align-items:stretch}
+.aboutPage .goals>div{padding:28px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.aboutPage .goals h2{color:var(--blue)}
+.aboutPage .portrait img{object-position:center 22%;transition:transform .65s}
+.credentials{display:flex;gap:25px;align-items:center;margin-bottom:56px;padding:34px;background:var(--panel);border-radius:18px;border:1px solid var(--line)}
+.credentials>svg{color:var(--blue);flex:none}
+.credentials .headline{font-size:32px;margin-bottom:12px}
+.credentials .action{flex:none}
+@media(hover:hover){
+.frame:hover img,.aboutPage .portrait:hover img{transform:scale(1.045)}
+.aboutPage .goals>div:hover,.credentials:hover{transform:translateY(-4px);border-color:var(--blue);box-shadow:0 12px 26px #00528312}
+}
+@media(max-width:1000px){.names{grid-template-columns:1fr}.formGrid{gap:30px;grid-template-columns: .85fr 1.15fr}.credentials>svg{display:none}}
+@media(max-width:760px){
+.innerBanner .wrap{padding-block:40px}
+.innerBanner .headline{font-size:clamp(36px,8vw,46px)}
+.innerBanner .actions{gap:12px 16px}
+.innerBanner .actions a{font-size:14px;gap:6px}
+.innerBanner .action{padding:6px 14px}
+.innerBanner .introCopy{font-size:16px;line-height:1.55}
+.innerBanner:before{background:linear-gradient(100deg,#02182bf2,#03244180),linear-gradient(0deg,#06203377,transparent)}
+.formGrid,.moment{grid-template-columns:1fr}
+.request{padding:22px 17px;border-radius:16px}
+.request .action{justify-self:stretch}
+.formGrid{gap:32px;padding-block:30px}
+.request{scroll-margin-top:12px}
+.channel{padding:14px 0;gap:15px}
+.channel a{font-size:16px;min-height:40px}
+.channel>span{width:42px;height:42px}
+.workLife .frame{margin-block:18px}
+.moment .frame{min-height:0;aspect-ratio:2}
+.years button{font-size:clamp(14px,3.8vw,17px)}
+.moment>div+div{padding:22px}
+.aboutPage .goals{margin-top:28px;gap:16px}
+.aboutPage .goals>div,.credentials{padding:21px}
+.aboutPage .executive{gap:18px}
+.aboutPage .portrait{width:150px;height:185px}
+.aboutPage blockquote{font-size:23px}
+.credentials{flex-direction:column;align-items:start;margin-bottom:36px}
+.aboutPage #journey .directoryHead{display:flex;gap:15px}
+.aboutPage #journey h2{font-size:30px}
+}
+

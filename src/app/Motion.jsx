@@ -50,7 +50,7 @@ export default function Motion(){
      {duration:540,delay:stagger*65,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})
    }
   },{rootMargin:'0px 0px -4% 0px'})
-  const watch=()=>document.querySelectorAll('.metrics>div,.split>div,.sectionHeading,.workGrid article,.process li,.clients .logos,.executive,.timeline li,.contactBand .wrap').forEach(el=>observer.observe(el))
+  const watch=()=>document.querySelectorAll('.metrics>div,.split>div,.sectionHeading,.workGrid article,.process li,.clients .logos,.executive,.formGrid>*,.channel,.credentials,.moment,.years,.contactBand .wrap').forEach(el=>observer.observe(el))
   const frame=requestAnimationFrame(watch)
   return ()=>{
    cancelAnimationFrame(frame)

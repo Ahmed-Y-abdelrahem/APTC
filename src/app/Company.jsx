@@ -24,10 +24,6 @@ export function Leadership(){
  <div><p className="eyebrow">Message from our CEO</p><blockquote>“At APTC, we believe that every successful project begins with trust, technical expertise, and an uncompromising commitment to quality.”</blockquote><strong>Mahmoud Hamdy</strong><p>Chief Executive Officer</p></div></div>
  <div className="split goals"><div><h2>Our mission</h2><p>Deliver engineering, procurement, construction and commissioning safely, with reliable maintenance throughout the life of each facility.</p></div><div><h2>Our vision</h2><p>Build enduring partnerships in power, industry and infrastructure by developing our people and applying new engineering technologies in the field.</p></div></div></section>
 }
-export function Journey(){
- return <section className="light"><div className="wrap space"><p className="eyebrow">Our journey</p><h2 className="headline">Two decades of growth</h2>
- <ol className="timeline">{[['2004','Company founded'],['2016','Electrical systems'],['2018','Oil & gas'],['2020','Automation'],['2022','Expansion'],['2025','EPC delivery']].map(([year,t])=><li key={year}><b>{year}</b>{t}</li>)}</ol></div></section>
-}
 const reasons=[
  [HardHat,'Multidisciplinary delivery','Engineers, certified technicians and project managers coordinate procurement, construction and site activities.'],
  [ClipboardCheck,'Quality control','Material inspection, instrument calibration and factory and site acceptance tests give each handover a documented technical record.'],
