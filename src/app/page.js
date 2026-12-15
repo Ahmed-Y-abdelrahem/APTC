@@ -1,5 +1,8 @@
-import { Hero,Catalog,ProfileBand } from './Showcase'
+import Hero from './Hero'
+import {Catalog,ProfileBand,Industries,Process} from './Showcase'
+import {Figures,Story,Assurance,Clients,ContactBand} from './Company'
 import {seo} from './catalog'
 export const metadata=seo('/','APTC | Engineering, Testing & Commissioning in Saudi Arabia','Explore APTC electrical, mechanical and automation services in Saudi Arabia, from system design to testing, commissioning and maintenance.')
-export default function Home(){return <><Hero/><div id="home"><Catalog/></div><ProfileBand/></>}
-
+export default function Home(){
+ return <><Hero/><Figures/><Story/><Catalog/><Industries/><Process/><Assurance/><Clients/><ProfileBand/><ContactBand/></>
+}

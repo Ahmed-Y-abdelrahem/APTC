@@ -1,11 +1,14 @@
 'use client';
 
-import { useState } from 'react';
+import {services} from '../../catalog'
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { fadeUp, stagger } from '../../../../lib/data/home/animations.js';
 import Link from 'next/link';
 
 const ContactPage = () => {
+  const [service,choose]=useState('')
+  useEffect(()=>{choose(new URLSearchParams(window.location.search).get('service')||'')},[])
   const [result, setResult] = useState("");
 
   const onSubmit = async (event) => {
@@ -36,7 +39,7 @@ const ContactPage = () => {
   };
 
   return (
-    <section className="py-16 px-4 bg-secondary/10 dark:bg-secondary/5">
+    <section className="py-16 px-4 light">
       <motion.div initial={false} animate="visible" variants={stagger} className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
 
         {/* Form Section */}
@@ -45,7 +48,7 @@ const ContactPage = () => {
           onSubmit={onSubmit}
           className="bg-white dark:bg-darkTheme/80 p-5 sm:p-10 min-w-0 rounded-3xl shadow-xl border border-gray-200 dark:border-white/10 grid gap-6"
         >
-          <h1 className="text-3xl font-bold">Contact APTC</h1>
+          <h2 className="text-3xl font-bold">Project enquiry</h2>
           <p className="text-gray-700 dark:text-white/70 mb-4">
             Fill out the form and we will get back to you as soon as possible.
           </p>
@@ -68,7 +71,7 @@ const ContactPage = () => {
             className="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-white/20 bg-white dark:bg-darkTheme/90 focus:outline-none focus:ring-2 focus:ring-primary transition"
           />
 
-          {/* Message */}
+          <label>Service of interest<select className="block w-full rounded-xl border bg-white dark:bg-darkTheme px-4 py-3" name="service" value={service} onChange={e=>choose(e.target.value)}><option value="">General enquiry</option>{services.map(([id,title])=><option key={id} value={id}>{title}</option>)}</select></label>
           <textarea
             name="message" id="message"
             aria-label="Your Message" placeholder="Your Message"
@@ -117,3 +120,4 @@ const ContactPage = () => {
 };
 
 export default ContactPage;
+

@@ -1,4 +1,4 @@
-import "./globals.css";
+import "./globals.css"; import "./corporate.css";
 import { ovo, outfit } from "./fonts";
 import ClientLayout from "./ClientLayout";
 import { ThemeProvider } from "next-themes";
@@ -28,4 +28,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
 

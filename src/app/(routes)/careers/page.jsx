@@ -36,16 +36,16 @@ const CareersPage = () => {
   };
 
   return (
-    <section className="py-16 px-4 bg-secondary/10 dark:bg-secondary/5">
+    <section className="py-16 px-4 light">
       <motion.div initial={false} animate="visible" variants={stagger} className="max-w-4xl mx-auto">
 
         {/* Hero Section */}
         <motion.div variants={fadeUp} className="text-center mb-16">
-          <h1 className="text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-4">
-            Join Our Team
-          </h1>
+          <h2 className="text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-4">
+            Submit your application
+          </h2>
           <p className="text-lg md:text-xl text-gray-700 dark:text-white/70">
-            Become part of a high-performance engineering team in Saudi Arabia and the GCC.
+            Select your engineering discipline and attach your CV.
           </p>
         </motion.div>
 
