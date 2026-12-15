@@ -1,23 +1,7 @@
-import ServicesHero from './sections/ServicesHero';
-import ServicesOverview from './sections/ServicesOverview';
-import CoreServices from './sections/CoreServices';
-import ProcessSection from './sections/ProcessSection';
-import IndustriesSection from './sections/IndustriesSection';
-import WhyChooseAPTC from './sections/WhyChooseAPTC';
-import CTASection from './sections/CTASection';
-
-const ServicesPage = () => {
-  return (
-    <>
-      <ServicesHero />
-      <ServicesOverview />
-      <CoreServices />
-      <ProcessSection />
-      <IndustriesSection />
-      <WhyChooseAPTC />
-      <CTASection />
-    </>
-  );
-};
-
-export default ServicesPage;
+import {Catalog,ProfileBand} from '../../Showcase'
+import {seo,base,services} from '../../catalog'
+export const metadata=seo('/services','Industrial Engineering Services & Products | APTC','Explore power systems, automation, oil and gas, industrial security, mechanical works, testing and maintenance in Saudi Arabia.')
+export default function Services(){
+ const data={'@context':'https://schema.org','@type':'ItemList',itemListElement:services.map(([id,name,,description],i)=>({'@type':'ListItem',position:i+1,item:{'@type':'Service',name,description,url:base+'/services#'+id,provider:{'@id':base+'/#company'}}}))}
+ return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(data)}}/><Catalog full/><ProfileBand/></>
+}

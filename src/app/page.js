@@ -1,26 +1,5 @@
-'use client';
-import HeroIntro from '../../src/app/(routes)/home/sections/HeroIntro';
-import AboutSection from '../../src/app/(routes)/home/sections/AboutSection';
-import ServicesSection from '../../src/app/(routes)/home/sections/ServicesSection';
-import WhyChooseUsSection from '../../src/app/(routes)/home/sections/WhyChooseUsSection';
-import CTASection from '../../src/app/(routes)/home/sections/CTASection';
-import HeroScene from './(routes)/home/HeroScene';
+import { Hero,Catalog,ProfileBand } from './Showcase'
+import {seo} from './catalog'
+export const metadata=seo('/','APTC | Engineering, Testing & Commissioning in Saudi Arabia','Explore APTC electrical, mechanical and automation services in Saudi Arabia, from system design to testing, commissioning and maintenance.')
+export default function Home(){return <><Hero/><div id="home"><Catalog/></div><ProfileBand/></>}
 
-
-export default function HomePage() {
-  return (
-    <main>
-      {/* Hero Scene - البطل الرئيسي */}
-      <section id="home" className="relative mt-18">
-      <HeroScene>
-        <HeroIntro />
-      </HeroScene>
-      </section>
-      {/* باقي الأقسام */}
-      <AboutSection />
-      <ServicesSection />
-      <WhyChooseUsSection />
-      <CTASection />
-    </main>
-  );
-}

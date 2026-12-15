@@ -18,7 +18,7 @@ module.exports = {
 
         lightHover: "#fcf4ff",
         darkHover: "#2a004a",
-        darkTheme: "#11001f",
+        darkTheme: "#081b2c",
 
         "aptc-dark": "#0b1220",
       },
@@ -48,3 +48,4 @@ module.exports = {
   },
   plugins: [],
 };
+

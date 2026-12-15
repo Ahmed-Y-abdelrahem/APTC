@@ -3,10 +3,8 @@ import { ovo, outfit } from "./fonts";
 import ClientLayout from "./ClientLayout";
 import { ThemeProvider } from "next-themes";
 
-export const metadata = {
-  title: "APTC Trading",
-  description: "Created by Ahmed Yousry",
-};
+import {base} from './catalog'
+const company={'@context':'https://schema.org','@type':'Organization','@id':base+'/#company',name:'APTC',url:base,logo:base+'/logo.png',foundingDate:'2004',email:'info@aptc.sa',telephone:'+966560269377',areaServed:'Saudi Arabia'}
 
 export default function RootLayout({ children }) {
   return (
@@ -17,14 +15,14 @@ export default function RootLayout({ children }) {
     >
       <body
         suppressHydrationWarning
-        className="font-outfit antialiased overflow-x-hidden leading-8 bg-white dark:bg-darkTheme dark:text-white"
+        className="font-outfit antialiased overflow-x-hidden leading-8 bg-white text-slate-900 dark:bg-darkTheme dark:text-white"
       >
         <ThemeProvider
           attribute="class"
           defaultTheme="light"
           enableSystem={false}
         >
-          <ClientLayout>{children}</ClientLayout>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(company)}}/><ClientLayout>{children}</ClientLayout>
         </ThemeProvider>
       </body>
     </html>
