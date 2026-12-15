@@ -8,7 +8,7 @@ export function ProfileLinks(){
  return <div className="actions"><Link className="action" href="/profile">View profile</Link><a className="action outlineBtn" download href={pdf}><Download size={18}/>Download PDF · 6.5 MB</a></div>
 }
 export function ProfileBand(){
- return <section className="light"><div className="wrap space split"><div className="profileCover"><Image src="/engineering.webp" width={1774} height={887} alt="APTC corporate profile cover"/></div><div><p className="eyebrow">APTC / 2026</p><h2 className="headline">Company profile</h2><p className="lead">Explore our engineering disciplines, vendor registrations, client directory and testing equipment in the 34-page corporate profile.</p><ProfileLinks/></div></div></section>
+ return <section id="credentials" className="light"><div className="wrap space split"><div className="profileCover"><Image src="/engineering.webp" width={1774} height={887} alt="APTC corporate profile cover"/></div><div><p className="eyebrow">APTC / 2026</p><h2 className="headline">Company profile</h2><p className="lead">Explore our engineering disciplines, vendor registrations, client directory and testing equipment in the 34-page corporate profile.</p><ProfileLinks/></div></div></section>
 }
 const photos=['Engineering','power','Buildings','Facilities','industrial-automation','Telecommunications','OilandGas','Energy','home-aptc','Infrastructure']
 const scope=[
@@ -40,11 +40,11 @@ export function Catalog({full=false}){
  </div></article>})}</div></section>
 }
 export function Industries(){
- return <section className="light"><div className="wrap space split"><div><p className="eyebrow">12 sectors</p><h2 className="headline">Industries we serve</h2>
+ return <section id="industries" className="light"><div className="wrap space split"><div><p className="eyebrow">12 sectors</p><h2 className="headline">Industries we serve</h2>
  <ul className="sectorList">{sectors.map(s=><li key={s}>{s}</li>)}</ul></div><div className="sectorArt"><Photo name="Infrastructure" alt="Road and urban infrastructure"/></div></div></section>
 }
 export function Process(){
- return <section className="wrap space"><p className="eyebrow">Project methodology</p><h2 className="headline">From inquiry to maintenance</h2>
+ return <section id="process" className="wrap space"><p className="eyebrow">Project methodology</p><h2 className="headline">From inquiry to maintenance</h2>
  <ol className="process">{[
  ['Inquiry & engineering','Review requirements, confirm site conditions and develop the design.'],
  ['Planning & procurement','Set the work sequence and source materials to the approved specifications.'],

@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  // Serve the compressed assets directly, independent of hosted image transformation quotas.
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

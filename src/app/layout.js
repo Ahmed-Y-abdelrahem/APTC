@@ -1,4 +1,4 @@
-import "./globals.css"; import "./corporate.css";
+import "./globals.css"; import "./corporate.css"; import "./experience.css";
 import { ovo, outfit } from "./fonts";
 import ClientLayout from "./ClientLayout";
 import { ThemeProvider } from "next-themes";
@@ -8,7 +8,7 @@ const company={'@context':'https://schema.org','@type':'Organization','@id':base
 
 export default function RootLayout({ children }) {
   return (
-    <html
+    <html data-scroll-behavior="smooth"
       lang="en"
       className={`${ovo.variable} ${outfit.variable}`}
       suppressHydrationWarning

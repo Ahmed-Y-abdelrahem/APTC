@@ -1,0 +1,91 @@
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+html:has(.sectionBar){scroll-padding-top:132px}
+#content:focus{outline:0}
+.readProgress{position:fixed;z-index:55;top:79px;left:0;height:3px;background:linear-gradient(90deg,#0081be,#41c2ed 80%,#d72326);width:100%;transform:scaleX(0);transform-origin:left;pointer-events:none}
+.topButton{position:fixed;bottom:max(22px,env(safe-area-inset-bottom));right:22px;z-index:35;display:grid;place-items:center;background:#006198;color:white;border:1px solid #ffffff70;box-shadow:0 6px 18px #00243e38;border-radius:50%;height:46px;width:46px;animation:enter .28s ease-out}
+.sectionBar{position:sticky;z-index:32;top:80px;background:var(--paper);border-block:1px solid var(--line);box-shadow:0 5px 18px #00304b08}
+.sectionBar .wrap{display:flex;justify-content:safe center;align-items:center;gap:clamp(18px,3vw,56px);overflow-x:auto;white-space:nowrap;scrollbar-width:none;position:relative}
+.sectionBar a{padding:9px 0;line-height:28px;color:var(--muted);font-size:15px;font-weight:500;position:relative}
+.sectionBar a[aria-current],.sectionBar a:hover{color:var(--blue)}
+.sectionBar a:after,header nav a:not(:last-child):after,.download:before{position:absolute;content:'';inset:auto 0 0;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .28s ease-out}
+.sectionBar a[aria-current]:after,.sectionBar a:hover:after,header nav a[aria-current]:after,header nav a:hover:after,.download:hover:before{transform:scaleX(1)}
+.sectionBar a:focus-visible{outline-offset:-3px}
+header nav a:not(:last-child),.download{position:relative;text-decoration:none}
+header nav a:not(:last-child):after{background:#d72326}
+header nav a:hover,.download:hover{text-decoration:none;color:var(--blue)}
+header nav a:last-child:hover{color:white}
+.mast>img{opacity:0;transform:scale(1.045);transition:opacity .72s ease,transform 1.25s cubic-bezier(.22,.61,.36,1)}
+.mast>img.currentPhoto{opacity:1;transform:scale(1)}
+.mast .wrap{min-height:clamp(540px,70svh,760px);padding:58px 0 100px}
+.mastText{animation:arrive .6s cubic-bezier(.2,.75,.25,1)}
+@keyframes arrive{from{transform:translateY(16px);opacity:.75}to{transform:none;opacity:1}}
+.discover{position:absolute;bottom:42px;left:0;display:flex;align-items:center;gap:10px;color:white;font-size:14px;letter-spacing:.035em}
+.discover svg{border:1px solid #ffffff70;width:30px;height:30px;border-radius:50%;padding:5px}
+.discover:hover svg{transform:translateY(4px)}
+.controls>button{background:#031e3450}
+.space{padding-block:clamp(44px,4.8vw,76px)}
+.banner .wrap{padding-block:clamp(58px,6vw,96px)}
+.metrics{padding:30px 0}
+.metrics dd{font-size:clamp(34px,3.1vw,52px)}
+.split{gap:5%}
+.storyArt,.sectorArt{height:clamp(360px,32vw,485px)}
+.storyArt>div,.sectorArt,.servicePhoto,.assureArt,.profileCover{background:#0a3450}
+.profileCover{overflow:hidden;border-radius:15px}
+.servicePhoto{height:clamp(164px,14vw,218px)}
+.complete .servicePhoto{height:clamp(180px,17vw,270px)}
+.workGrid,.logos,.timeline,.process{margin-top:30px}
+.serviceText{padding:18px 23px 24px}
+.serviceText p,.process p,.reason p{font-size:16px;line-height:1.58}
+.process li,.timeline li{position:relative}
+.process li:before,.timeline li:before{content:'';position:absolute;top:-2px;left:0;width:30px;height:2px;background:var(--blue);transition:width .45s}
+a,button,.action,.jump a,summary,.reason,.reason svg,.metrics dd,.download svg,.action svg,.discover svg,.servicePhoto span,.serviceText h3 svg,.logos img{transition:color .24s,background-color .24s,box-shadow .3s,transform .32s,border-color .28s}
+.storyArt img,.assureArt img,.sectorArt img,.profileCover img{transition:transform .75s cubic-bezier(.25,.65,.3,1)}
+.workGrid article{transition:box-shadow .35s,border-color .35s,transform .35s}
+.reason{gap:16px;padding-block:17px}
+.logos img{height:105px;padding:24px}
+details[open]>:not(summary){animation:enter .32s ease-out}
+summary{width:fit-content}
+.gear summary{width:100%}
+.sectorList li{transition:padding .28s,color .28s}
+@media(hover:hover) and (pointer:fine){
+.action:hover,.topButton:hover,.controls>button:hover{transform:translateY(-3px);box-shadow:0 10px 24px #00253e32}
+.action:hover svg,.download:hover svg,.workGrid article:hover h3 svg{transform:translate(3px,-3px)}
+.workGrid article:hover{transform:translateY(-5px)}
+.workGrid article:hover .servicePhoto span{background:#006198;color:white}
+.storyArt>div:hover img,.assureArt:hover img,.profileCover:hover img,.sectorArt:hover img{transform:scale(1.055)}
+.process li:hover:before,.timeline li:hover:before{width:100%}
+.reason:hover svg,.metrics div:hover dd{transform:translateY(-4px)}
+.logos img:hover{transform:scale(1.05);position:relative;z-index:2;box-shadow:0 6px 24px #001e3420}
+.sectorList li:hover{padding-left:5px;color:var(--blue)}
+.jump a:hover{transform:translateY(-2px);border-color:var(--blue)}
+}
+button:active,.action:active{transform:scale(.97)}
+@media(max-width:900px){.split{gap:28px}.workGrid{gap:19px}.topButton{right:14px;bottom:16px;width:42px;height:42px}}
+@media(max-width:760px){
+.mast .wrap{min-height:clamp(524px,66svh,610px);padding:40px 0 92px}
+.mast .controls{bottom:23px}
+.discover{display:none}
+.sectionBar .wrap{width:100%;padding-inline:5%;gap:22px}
+.sectionBar a{font-size:14px}
+.space{padding-block:38px}
+.metrics{padding:22px 0;gap:16px 0}
+.metrics dt{line-height:1.6}
+.storyArt,.sectorArt{height:clamp(225px,65vw,330px)}
+.storyArt>div+div{border-width:5px}
+.assureArt{height:195px;margin-top:21px}
+.assure .split{gap:8px}
+.reason h3,.serviceText h3{font-size:20px}
+.servicePhoto,.complete .servicePhoto{height:clamp(160px,44vw,230px)}
+.serviceText{padding:16px 18px 20px}
+.complete ul{margin-top:14px;padding-top:12px;line-height:1.65}
+.serviceText .download{margin-top:16px;font-size:15px}
+.logos img{height:72px;padding:12px}
+.lead{margin-top:16px;font-size:17px}
+.headline{font-size:clamp(31px,7vw,42px)}
+.contactBand{padding:38px 0}
+.process{gap:18px}
+.jump{gap:7px;margin-top:21px}
+.jump a{font-size:13px;line-height:1.45;padding:7px 11px}
+}
+@media(max-width:370px){.mast h1{font-size:39px}.mastText>p:last-of-type{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}

@@ -12,7 +12,7 @@ export function Figures(){
  return <dl className="metrics wrap">{[['150+','Projects completed'],['80+','Clients served'],['30+','Qualified engineers'],['24/7','Technical support']].map(([n,t])=><div key={t}><dt>{t}</dt><dd>{n}</dd></div>)}</dl>
 }
 export function Story({about=false}){
- return <section className="light"><div className="wrap space split">
+ return <section id="overview" className="light"><div className="wrap space split">
  <div className="storyArt"><div><Photo name="Engineering" alt="Engineers reviewing mechanical drawings"/></div><div><Photo name="Project" alt="Project planning meeting"/></div></div>
  <div><p className="eyebrow">Who we are</p><h2 className="headline">One team from design to handover</h2>
  <p className="lead">APTC Trading Co. Ltd brings electrical, mechanical and automation engineers together with procurement and construction teams in Saudi Arabia.</p>
@@ -35,7 +35,7 @@ const reasons=[
  [Headphones,'Long-term support','Mobile teams provide condition monitoring, preventive maintenance and round-the-clock technical support.']
 ]
 export function Assurance(){
- return <section className="assure"><div className="wrap space split"><div><p className="eyebrow">Why choose APTC</p><h2 className="headline">How we protect project quality</h2>
+ return <section id="quality" className="assure"><div className="wrap space split"><div><p className="eyebrow">Why choose APTC</p><h2 className="headline">How we protect project quality</h2>
  <div className="assureArt"><Photo name="Facilities"/></div></div><div>{reasons.map(([Icon,t,p])=><div className="reason" key={t}><Icon size={27}/><div><h3>{t}</h3><p>{p}</p></div></div>)}</div></div></section>
 }
 const names=['ISCOSA','ABB','Saudi Electricity Company','Aramco','Al Mashariq','Al Razi','Al Bawani','SSEM','Maaden','Delma','Al Rashid','Azmeel','Techsen','Saudi Ministry of Interior','MEC','Wescosa','Kasab','Proger','stc','Mobily','Integrated Dawiyat','Saudi Project Management Solutions','GACA','Petro Rabigh','Advanced Energy Company','SABIC','Schneider Electric','Saline Water Conversion Corporation','National Water Company','Hyundai']
@@ -44,7 +44,7 @@ function Logos({ids}){
 }
 export function Clients(){
  const featured=[3,25,2,1,26,8,18,19,28,22,23,29]
- return <section className="wrap space clients"><p className="eyebrow">Our clients</p><h2 className="headline">Across Saudi industry</h2><Logos ids={featured}/>
+ return <section id="clients" className="wrap space clients"><p className="eyebrow">Our clients</p><h2 className="headline">Across Saudi industry</h2><Logos ids={featured}/>
  <details><summary>Full client directory</summary><Logos ids={names.map((_,i)=>i).filter(i=>!featured.includes(i))}/></details></section>
 }
 export function ContactBand(){
