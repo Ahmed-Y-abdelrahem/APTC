@@ -1,4 +1,4 @@
-import "./globals.css"; import "./corporate.css"; import "./experience.css";
+import "./globals.css"; import "./corporate.css"; import "./experience.css"; import "./slides.css";
 import { ovo, outfit } from "./fonts";
 import ClientLayout from "./ClientLayout";
 import { ThemeProvider } from "next-themes";

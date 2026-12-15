@@ -1,0 +1,83 @@
+.mast .wrap{min-height:clamp(510px,calc(88svh - 80px),840px);padding-block:clamp(42px,6svh,86px) 100px}
+.slideStack{display:grid;width:100%;min-width:0}
+.mastText{grid-area:1/1;align-self:center;width:100%;min-width:0;animation:none;transition:opacity .5s ease .22s,transform .7s cubic-bezier(.22,.68,.27,1) .14s;transform:none}
+.mastText[inert]{opacity:0;transform:translateY(12px);transition:opacity .24s,transform .35s;pointer-events:none}
+.mast .heroHeading{font-size:clamp(54px,min(6.4vw,10.8svh),100px)}
+.mast>img{transition:opacity .95s ease,transform 0s 1s;transform:scale(1)}
+.mast>img.currentPhoto{transform:scale(1.055);transition:opacity .95s ease,transform 6.2s linear}
+.mast:before{background:linear-gradient(92deg,#02182bf5,#031f35cc 37%,#06203324 85%),linear-gradient(0deg,#011e35b0,transparent 50%)}
+.mast .controls>button{display:grid;place-items:center;width:44px;height:44px;padding:0}
+.controls div button[aria-pressed=true]{background-image:linear-gradient(#ffffff55,#ffffff55)}
+.controls b{display:block;height:3px;transform-origin:left;background:#6dd2ff}
+.counting{animation:progressFill 5s linear}
+@keyframes progressFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.servicesIntro .banner .wrap{padding-block:clamp(44px,5vw,84px)}
+.servicesIntro .headline{font-size:clamp(40px,4.7vw,72px)}
+.directory{position:relative;padding-block:clamp(38px,4vw,66px)}
+.serviceAnchor{position:absolute;top:0;left:0;width:1px;height:1px;pointer-events:none}
+.directoryHead,.stepper,.serviceList button,.stepper button,.focusText li{display:flex;align-items:center}
+.directoryHead{justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:28px}
+.stepper{gap:10px}
+.stepper span{letter-spacing:.08em;font-size:14px;color:var(--muted);margin-right:6px}
+.stepper button{border-radius:50%;border:1px solid var(--line);width:44px;height:44px;justify-content:center;color:var(--blue)}
+.directoryGrid{display:grid;grid-template-columns:minmax(310px,32%) 1fr;align-items:start;gap:clamp(20px,3.5vw,60px)}
+.serviceList{display:grid;gap:4px}
+.serviceList button{gap:16px;text-align:left;padding:16px 14px;line-height:1.35;min-height:57px;border-radius:10px;border-bottom:1px solid var(--line);font-size:17px;font-weight:500;width:100%}
+.serviceList small{color:var(--blue);font-size:13px;font-variant-numeric:tabular-nums}
+.serviceList svg{margin-left:auto;flex:none}
+.serviceList button:hover{background:var(--panel);color:var(--blue)}
+.serviceList button[aria-pressed=true],.stepper button:hover{background:#006198;color:white;border-color:#006198}
+.serviceList button[aria-pressed=true] small{color:#c2eaff}
+.serviceList button:hover svg{transform:translateX(3px)}
+.directoryGrid select{display:none}
+.serviceFocus{border-radius:20px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+.focusPhoto{height:clamp(210px,19vw,320px);position:relative;overflow:hidden;background:#062742}
+.focusPhoto img{object-fit:cover;animation:serviceZoom .9s ease-out}
+@keyframes serviceZoom{from{transform:scale(1.045);opacity:.65}}
+.focusText{padding:clamp(20px,2.2vw,36px);animation:arrive .45s ease}
+.focusText h3{font-size:clamp(26px,2.2vw,36px);font-weight:600;line-height:1.15;letter-spacing:-.035em}
+.focusText p{margin-top:12px;line-height:1.55;color:var(--muted);font-size:17px}
+.focusText ul{border-top:1px solid var(--line);margin-block:18px 24px;padding-top:17px;display:grid;gap:7px}
+.focusText li{gap:10px;line-height:1.45}
+.focusText li svg{color:var(--blue);flex:none}
+@media(max-width:900px){
+.directoryGrid{grid-template-columns:1fr;gap:18px}
+.serviceList{display:none}
+.directoryGrid select{display:block;min-width:0;width:100%;padding:13px 10px;border-radius:10px;border:1px solid var(--blue);background:var(--paper);color:var(--blue);font-weight:500}
+.directoryHead{margin-bottom:18px}
+.focusPhoto{height:clamp(155px,41vw,275px)}
+}
+@media(max-width:760px){
+.mast .wrap{padding-block:36px 92px;min-height:clamp(490px,calc(80svh - 80px),670px)}
+.mast .heroHeading{font-size:clamp(39px,11.8vw,68px)}
+.mast:before{background:linear-gradient(95deg,#031e34ed,#04244077),linear-gradient(0deg,#021e35b8,transparent)}
+.mast .controls{gap:9px;justify-content:space-between}
+.mast .controls>button:first-of-type{margin:0}
+.controls div button{width:clamp(20px,7vw,32px)}
+.mast .actions{margin-top:20px}
+.mastText>p:last-of-type{font-size:16px}
+.mast .heroHeading span{margin:12px 0 17px}
+.mast .action{padding-inline:10px}
+.directoryHead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.stepper span{display:none}
+.stepper{gap:6px}
+.directoryHead h2{font-size:29px}
+.focusText p{font-size:16px}
+}
+@media(max-width:375px){
+.mast .action{font-size:13px;padding:6px 9px}
+.mast .controls{gap:5px}
+.mast .eyebrow{font-size:10px}
+.mast .heroHeading{font-size:11.5vw}
+}
+@media(max-height:540px) and (orientation:landscape){
+.mast .wrap{min-height:calc(100svh - 80px);padding-block:24px 78px}
+.mast .heroHeading{font-size:clamp(34px,5vw,48px)}
+.mast .heroHeading em{display:inline}
+.mast .heroHeading span{margin:6px 0 10px}
+.mastText>p:last-of-type{font-size:15px;line-height:1.35}
+.mast .actions{margin-top:14px}
+.mast .controls{bottom:15px;left:auto;right:0}
+.discover{display:none}
+}
+@media(prefers-reduced-motion:reduce){.mast>img.currentPhoto{transform:none}}

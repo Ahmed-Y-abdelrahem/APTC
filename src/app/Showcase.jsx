@@ -1,3 +1,4 @@
+import ServiceExplorer from './ServiceExplorer'
 import Link from 'next/link'
 import Image from 'next/image'
 import {ArrowUpRight,Download} from 'lucide-react'
@@ -24,20 +25,16 @@ const scope=[
  ['Power and distribution equipment','Industrial drives and servo systems','Sensors and remote I/O']
 ]
 export function Catalog({full=false}){
- const items=full?services:[0,1,7,3,4,6].map(i=>services[i])
+ if(full)return <ServiceExplorer items={services.map(([id,title,,detail],i)=>({id,title,detail,scope:scope[i],photo:photos[i]}))}/>
  return <section className="wrap space" id="services"><div className="sectionHeading"><div><p className="eyebrow">Our capabilities</p>
- <h2 className="headline">{full?'Services & products':'Engineering services'}</h2></div>
- {!full&&<Link href="/services" className="download">All services & products <ArrowUpRight size={18}/></Link>}</div>
- {full&&<div className="jump">{services.map(([id,t])=><a href={'#'+id} key={id}>{t}</a>)}</div>}
- <div className={'workGrid '+(full?'complete':'')}>{items.map(item=>{
- const [id,title,Icon,detail]=item
- const i=services.indexOf(item)
- return <article key={id} id={full?id:undefined}>
+ <h2 className="headline">Engineering services</h2></div>
+ <Link href="/services" className="download">All services & products <ArrowUpRight size={18}/></Link></div>
+ <div className="workGrid">{[0,1,7,3,4,6].map(i=>{
+ const [id,title,Icon,detail]=services[i]
+ return <article key={id}>
  <div className="servicePhoto"><Photo name={photos[i]} sizes="(max-width:760px) 94vw, 35vw"/><span><Icon size={23}/></span></div>
- <div className="serviceText"><h3>{full?title:<Link href={'/services#'+id}>{title}<ArrowUpRight size={22}/></Link>}</h3>
- <p>{detail}</p>
- {full&&<><ul>{scope[i].map(s=><li key={s}>{s}</li>)}</ul><Link href={'/contact?service='+id} className="download">Enquire about this service <ArrowUpRight size={17}/></Link></>}
- </div></article>})}</div></section>
+ <div className="serviceText"><h3><Link href={'/services#'+id}>{title}<ArrowUpRight size={22}/></Link></h3>
+ <p>{detail}</p></div></article>})}</div></section>
 }
 export function Industries(){
  return <section id="industries" className="light"><div className="wrap space split"><div><p className="eyebrow">12 sectors</p><h2 className="headline">Industries we serve</h2>

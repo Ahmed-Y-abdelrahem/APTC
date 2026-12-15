@@ -87,5 +87,5 @@ button:active,.action:active{transform:scale(.97)}
 .jump{gap:7px;margin-top:21px}
 .jump a{font-size:13px;line-height:1.45;padding:7px 11px}
 }
-@media(max-width:370px){.mast h1{font-size:39px}.mastText>p:last-of-type{font-size:16px}}
+@media(max-width:370px){.mast .heroHeading{font-size:39px}.mastText>p:last-of-type{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
