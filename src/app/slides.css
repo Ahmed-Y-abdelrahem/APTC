@@ -81,3 +81,4 @@
 .discover{display:none}
 }
 @media(prefers-reduced-motion:reduce){.mast>img.currentPhoto{transform:none}}
+.mast{touch-action:pan-y pinch-zoom}
